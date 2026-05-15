@@ -1,0 +1,6 @@
+{
+  "name": "meslzy-skills",
+  "skills": [
+    "./skills/structure"
+  ]
+}
